@@ -1,7 +1,3 @@
-# DOWNLOAD:
-
-[![Download](https://img.shields.io/badge/⬇️_Download-ZiltrionX-1f6feb?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/ZiltrionX/ziltrionx.github.io/releases/download/2.3.0/ZiltrionX.exe)
-
 -------------------
 🇬🇧 English
 ------------------------------------------------------------------------
@@ -23,28 +19,43 @@ ZiltrionX VGC (Virtual Game Controller) is an innovative software that allows yo
 
 -------------------------------------
 🛠️ Installation & Setup (Tutorial)
-------------------------------------
-# Follow these steps to get started:
+-----------------------------------------
 
-- Install Driver (PC):
+# Since GitHub only downloads the files (it does not install them automatically), please follow this step-by-step guide.
 
-Download the ViGEmBusSetup_x64.exe file and install it on your PC. (A Windows restart is recommended after installation). This driver is required for your PC to recognize the virtual controller.
+# Step 1: Download Files
 
-- Run Server (PC):
+Go to the "Releases" tab on the GitHub page.
+Download the ViGEmBusSetup_x64.exe and mobile_controller.exe files to your computer (into your Downloads folder).
+Download the MobileController.apk file directly to your phone (using your phone's web browser).
 
-Download the mobile_controller.exe file and run it. (If Windows Firewall prompts, allow access). A black console window will open, indicating it is waiting for a phone connection.
+# Step 2: Install Driver on PC
 
-- Install App (Phone):
+Open the Downloads folder on your PC.
+Double-click the ViGEmBusSetup_x64.exe file.
+Follow the installer steps (Next, Install, Finish).
+Important: Restart your Windows PC after the installation is complete!
 
-Download the MobileController.apk file to your phone and install it. (If your phone blocks installation from unknown sources, you need to enable "Install unknown apps" in your browser's settings).
+# Step 3: Run Server on PC
 
-- Connect & Setup IP:
+After restarting, find the mobile_controller.exe file in your Downloads folder.
+Double-click it.
+If Windows Firewall pops up and asks for permission, click "Allow access".
+A black console window will open, displaying: "Mobil kontroller csatlakoztatva... Várakozás telefonra...". Keep this window open in the background while playing!
 
-Open the app on your phone.
-Click the SET button to open the Settings menu.
-In the PC IP Címe (PC IP Address) field, enter your computer's local IP address (e.g., 192.168.0.104). You can find this on your PC by typing ipconfig in the Command Prompt (CMD) and looking for the IPv4 Address.
-Press the SAVE button.
-Go back (X button), and you are ready to play! If button presses appear on your PC console, you are good to go.
+# Step 4: Install App on Phone
+
+On your phone, open your Downloads folder and tap the MobileController.apk file.
+Your phone will likely warn you about installing from an unknown source. Tap "Settings" on the pop-up and enable "Install unknown apps" for your web browser.
+Go back and tap "Install". Wait for it to finish, then open the app.
+
+# Step 5: Connect & Setup IP Address
+
+On your PC, open a Command Prompt (search for cmd in the Start menu), type ipconfig, and press Enter. Look for the "IPv4 Address" line (e.g., 192.168.0.104). This is your PC's IP address.
+In the phone app, tap the SET button in the bottom right corner to open the Settings menu.
+Enter the IP address you just found into the PC IP Címe (PC IP Address) field, then press the SAVE button.
+Go back to the main screen by pressing the X button.
+If everything is done correctly, you will see your button presses appearing in the black console window on your PC. You are ready to play!
 
 ----------------------------------------------------
 # ⚖️ Intellectual Property & Licensing
