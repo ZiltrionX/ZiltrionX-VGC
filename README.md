@@ -30,7 +30,7 @@ GitHub provides the downloadable files but does not install them automatically. 
 Open the **Releases** section of the GitHub repository.
 
 Download:
-- `ZiltrionX-VGC.exe` – Windows server application.
+- `ZiltrionX-VGC_SERVER.exe` – Windows server application.
 - `MobileController.apk` – Android application.
 - `ViGEmBusSetup_x64.exe` – Required virtual controller driver.
 
@@ -44,7 +44,7 @@ Download:
 
 ### Step 3: Start the Windows Server
 
-1. Open `ZiltrionX-VGC.exe`.
+1. Open `ZiltrionX-VGC_SERVER.exe`.
 2. If Windows Firewall asks for permission, allow the application to communicate on your private network.
 3. The ZiltrionX-VGC graphical interface should appear.
 4. Start the server using the server control in the application.
