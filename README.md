@@ -129,3 +129,9 @@ Have an idea for a new feature? Found a bug, or simply want to share your experi
 Open a new **Issue** on GitHub or contact me directly.
 
 All constructive feedback is appreciated!
+
+---
+
+## 🤖 AI Assistance Notice
+
+AI tools were used to assist with parts of the development process, including coding, troubleshooting, and documentation. The project concept, direction, decisions, and final implementation are managed by the developer.
