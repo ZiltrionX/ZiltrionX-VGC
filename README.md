@@ -1,84 +1,131 @@
--------------------
-🇬🇧 English
-------------------------------------------------------------------------
-🎮 ZiltrionX VGC
---------------------
+# 🎮 ZiltrionX-VGC
 
-ZiltrionX VGC (Virtual Game Controller) is an innovative software that allows you to transform your smartphone into a fully functional Xbox 360 controller for PC games. Use your phone's touchscreen and gyroscope, and enjoy the freedom of wireless, customizable controls in any game!
+**ZiltrionX-VGC (Virtual Game Controller)** is a Windows application that allows you to use your Android smartphone as a wireless game controller for PC games.
 
----------------------------
-✨ Features
--------------------------------
+The application consists of two parts: the Android mobile app and the Windows server. Your phone sends controller inputs over your local Wi-Fi network, while the PC server translates them into virtual game controller inputs.
 
-- 📱 Full Xbox 360 Controller Emulation: Your PC and games will recognize your phone exactly as if it were a real Xbox controller.
-- 🎯 Gyro Aiming: Tilt your phone, and the in-game camera follows! Perfect for FPS games like CS2, GTA V, or Call of Duty.
-- 🚗 Gyro Steering: Tilt your phone like a steering wheel to control cars instead of using the left joystick!
-- 📳 Haptic Feedback (Rumble): When vibration occurs in the game (e.g., crashes or shooting), your phone will vibrate accordingly.
-- 🖐️ Anti-slip Smart Buttons: Thanks to custom coding, if your finger slips slightly while holding a button, it stays pressed until you actually lift your finger off the screen.
-- ⚙️ Built-in Settings Menu: Change the PC IP address, toggle the Debug console, and enable/disable the gyroscope or rumble directly from the app.
+---
 
--------------------------------------
-🛠️ Installation & Setup (Tutorial)
------------------------------------------
+## ✨ Features
 
-# Since GitHub only downloads the files (it does not install them automatically), please follow this step-by-step guide.
+- 📱 **Virtual Game Controller:** Use your smartphone as a wireless controller for PC games.
+- 🎮 **Game Compatibility:** Emulates an Xbox 360-compatible virtual controller through ViGEmBus.
+- 🎯 **Gyro Aiming:** Use your phone's gyroscope to control the in-game camera.
+- 🚗 **Gyro Steering:** Tilt your phone like a steering wheel to control vehicles.
+- 📳 **Haptic Feedback (Rumble):** Receive vibration feedback on your phone when supported by the application.
+- 🖐️ **Smart Touch Buttons:** Custom touch handling helps prevent accidental button releases when your finger moves slightly.
+- ⚙️ **Built-in Settings:** Configure the PC IP address and adjust application settings directly from the mobile app.
+- 🖥️ **Windows GUI:** A dedicated desktop interface for managing the server.
+- 🛠️ **Debug Console:** Monitor incoming controller data and troubleshoot connection problems.
+- 🌐 **Wireless Connection:** Communicates over your local Wi-Fi network using UDP.
 
-# Step 1: Download Files
+---
 
-Go to the "Releases" tab on the GitHub page.
-Download the ViGEmBusSetup_x64.exe and mobile_controller.exe files to your computer (into your Downloads folder).
-Download the MobileController.apk file directly to your phone (using your phone's web browser).
+## 🛠️ Installation & Setup
 
-# Step 2: Install Driver on PC
+GitHub provides the downloadable files but does not install them automatically. Follow these steps to get started.
 
-Open the Downloads folder on your PC.
-Double-click the ViGEmBusSetup_x64.exe file.
-Follow the installer steps (Next, Install, Finish).
-Important: Restart your Windows PC after the installation is complete!
+### Step 1: Download the Files
 
-# Step 3: Run Server on PC
+Open the **Releases** section of the GitHub repository.
 
-After restarting, find the mobile_controller.exe file in your Downloads folder.
-Double-click it.
-If Windows Firewall pops up and asks for permission, click "Allow access".
-A black console window will open, displaying: "Mobil kontroller csatlakoztatva... Várakozás telefonra...". Keep this window open in the background while playing!
+Download:
+- `ZiltrionX-VGC.exe` – Windows server application.
+- `MobileController.apk` – Android application.
+- `ViGEmBusSetup_x64.exe` – Required virtual controller driver.
 
-# Step 4: Install App on Phone
+### Step 2: Install ViGEmBus
 
-On your phone, open your Downloads folder and tap the MobileController.apk file.
-Your phone will likely warn you about installing from an unknown source. Tap "Settings" on the pop-up and enable "Install unknown apps" for your web browser.
-Go back and tap "Install". Wait for it to finish, then open the app.
+1. Open the downloaded `ViGEmBusSetup_x64.exe` file.
+2. Follow the installation instructions.
+3. Restart your PC if required by the installer.
 
-# Step 5: Connect & Setup IP Address
+**Important:** The ViGEmBus driver is required for virtual controller emulation.
 
-On your PC, open a Command Prompt (search for cmd in the Start menu), type ipconfig, and press Enter. Look for the "IPv4 Address" line (e.g., 192.168.0.104). This is your PC's IP address.
-In the phone app, tap the SET button in the bottom right corner to open the Settings menu.
-Enter the IP address you just found into the PC IP Címe (PC IP Address) field, then press the SAVE button.
-Go back to the main screen by pressing the X button.
-If everything is done correctly, you will see your button presses appearing in the black console window on your PC. You are ready to play!
+### Step 3: Start the Windows Server
 
-----------------------------------------------------
-# ⚖️ Intellectual Property & Licensing
+1. Open `ZiltrionX-VGC.exe`.
+2. If Windows Firewall asks for permission, allow the application to communicate on your private network.
+3. The ZiltrionX-VGC graphical interface should appear.
+4. Start the server using the server control in the application.
 
-ZiltrionX VGC is a closed-source project. The software (the .exe and .apk files) is free to download and use for everyone. However, I do not share the source code of the project (Python and Kotlin files), and it is strictly prohibited to reverse-engineer, copy, or modify the software. If you find a bug or have an idea, please contact me (below).
+Keep the application running while using your phone as a controller.
 
-----------------------------------------
-💡 Closing Words
----------------------------------------
+### Step 4: Install the Android App
 
-ZiltrionX VGC aims to provide a free, customizable, and modern alternative to expensive physical controllers. Based on feedback, it will be expanded with more features (like analog triggers and macros) in the future.
+1. Transfer or download `MobileController.apk` to your phone.
+2. Open the APK file.
+3. If Android blocks the installation, allow your browser or file manager to install unknown apps.
+4. Complete the installation and open the application.
 
-------------------------------
-🤝 Share
------------------------------
+### Step 5: Configure the Connection
 
-If you like the program and find it useful, please share it with your friends and the gaming community! Your support and positive feedback help the development.
+Your phone and PC must be connected to the same local Wi-Fi network.
 
----------------------------------
-📬 Contact & Suggestions
----------------------------------
+**Find your PC's IP address:**
 
-# Contact: ziltrionx.dev@gmail.com
+1. Open Command Prompt on your PC.
+2. Enter `ipconfig`.
+3. Find the **IPv4 Address** under your active network adapter.
 
-Do you have a great idea for the next feature? Found a bug, or just want to say thanks?
-Open a new "Issue" here on GitHub, or contact me directly! I appreciate all constructive feedback to make ZiltrionX VGC even better.
+Example: `192.168.0.104`
+
+**Configure the mobile app:**
+
+1. Open the settings menu in the MobileController app.
+2. Enter your PC's IPv4 address in the **PC IP Address** field.
+3. Save the settings.
+4. Return to the main controller screen.
+
+The server uses UDP port `5000`.
+
+### Step 6: Connect and Test
+
+1. Make sure the ZiltrionX-VGC server is running.
+2. Enable the Debug Console in the Windows application if you want to monitor incoming data.
+3. Use the buttons or analog controls on your phone.
+4. Incoming controller data should appear in the Debug Console.
+
+If the data appears correctly, the connection is working!
+
+You can now use your smartphone as a wireless PC game controller.
+
+---
+
+## ⚖️ Intellectual Property & Licensing
+
+ZiltrionX-VGC is a closed-source project.
+
+The compiled software (EXE and APK) is free to download and use. However, the source code, including the Python and Kotlin files, is not publicly distributed.
+
+Reverse-engineering, unauthorized copying, redistribution, or modification of the software is prohibited.
+
+If you discover a bug or have a suggestion, please contact me.
+
+---
+
+## 💡 Future Development
+
+ZiltrionX-VGC aims to provide a free, customizable, and modern alternative to traditional physical controllers.
+
+The project may receive additional features and improvements in future releases, based on testing and community feedback.
+
+---
+
+## 🤝 Share
+
+If you enjoy using ZiltrionX-VGC, feel free to share it with your friends and the gaming community!
+
+Your feedback and support help improve the project.
+
+---
+
+## 📬 Contact & Suggestions
+
+**Contact:** [ziltrionx.dev@gmail.com](mailto:ziltrionx.dev@gmail.com)
+
+Have an idea for a new feature? Found a bug, or simply want to share your experience?
+
+Open a new **Issue** on GitHub or contact me directly.
+
+All constructive feedback is appreciated!
